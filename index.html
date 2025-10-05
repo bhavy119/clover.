@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CLOVER</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="preloader">
+        <div class="loader"></div>
+    </div>
+
+    <canvas id="particles-canvas"></canvas>
+
+    <header class="hero">
+        <div class="parallax-layer layer1"></div>
+        <div class="parallax-layer layer2"></div>
+        <div class="hero-content">
+            <h1>CLOVER</h1>
+            <p>Eco-friendly recycled products, distributed. Funded by ads.</p>
+            <button class="btn" onclick="scrollToSection('how')">Know How It Works</button>
+        </div>
+    </header>
+
+    <section id="why" class="section why-clover">
+        <h2>Why CLOVER?</h2>
+        <div class="cards">
+            <div class="card" onclick="zoomCard(this)">
+                <div class="icon">&#10084;</div> <!-- Heart icon -->
+                <h3>For You</h3>
+                <p>Get affordable eco-friendly products for daily use.</p>
+            </div>
+            <div class="card" onclick="zoomCard(this)">
+                <div class="icon">&#8593;</div> <!-- Arrow up icon -->
+                <h3>For Advertisers</h3>
+                <p>Boost your brand with eco-conscious ads seen daily.</p>
+            </div>
+            <div class="card" onclick="zoomCard(this)">
+                <div class="icon">&#127758;</div> <!-- Globe icon -->
+                <h3>For the Planet</h3>
+                <p>Reduce waste with products made from recycled materials.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="how" class="section how-works">
+        <h2>How CLOVER Works</h2>
+        <div class="steps">
+            <div class="step card" onclick="zoomCard(this)">
+                <div class="icon">&#9851;</div> <!-- Recycle icon -->
+                <h3>1. Collect</h3>
+                <p>We gather flowers and recyclables from local sources to create eco-friendly notebooks and paper products.</p>
+            </div>
+            <div class="step card" onclick="zoomCard(this)">
+                <div class="icon">&#10024;</div> <!-- Sparkle icon for create -->
+                <h3>2. Create</h3>
+                <p>Our team crafts sustainable products like notebooks, paper, bags and bottles with ad space.</p>
+            </div>
+            <div class="step card" onclick="zoomCard(this)">
+                <div class="icon">&#128101;</div> <!-- People icon -->
+                <h3>3. Distribute</h3>
+                <p>We share affordable notebooks, paper products and other eco-items at public gatherings.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section join-movement">
+        <h2>Join the CLOVER Movement!</h2>
+        <p>Want to advertise with us or grab affordable eco-products? Connect with us!</p>
+        <button id="contact-btn" class="btn">Contact Us</button>
+        <div id="contact-info" class="contact-hidden">
+            <p>Call us at: 8112292573</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 ReLife. All rights reserved.</p>
+        <p>Email: <a href="mailto:freedomdclover@gmail.com">freedomdclover@gmail.com</a></p>
+        <p>Follow us on Instagram <a href="https://www.instagram.com/clover_119?=MXczbWEycGpwcmducQ==" target="_blank">@clover_119</a></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
